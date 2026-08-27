@@ -28,16 +28,32 @@ My interests span:
 I enjoy taking an idea from **circuit → code → prototype → working system**.
 
 
-
 # 🧰 Tech Stack
+
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,arduino,visualstudio" height="55"/>
-<img src="https://cdn.simpleicons.org/microchip/FFFFFF" height="55"/>
-<img src="https://cdn.simpleicons.org/fusion/FFFFFF" height="55"/>
-<img src="https://cdn.simpleicons.org/xilinx/FFFFFF" height="55"/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" /> </div>
+<!-- Programming & Development -->
+<img src="https://skillicons.dev/icons?i=python,c,cpp,arduino,visualstudio,git,github,vscode&perline=8" height="55"/>
 
+<br><br>
+
+<!-- Electronics & Design -->
+<img src="https://img.shields.io/badge/MCU-Embedded%20Systems-1f1f1f?style=for-the-badge&logo=microchip&logoColor=white" height="40"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Fusion%20360-Design-1f1f1f?style=for-the-badge&logo=autodesk&logoColor=white" height="40"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Xilinx%20Vivado-FPGA-1f1f1f?style=for-the-badge&logo=xilinx&logoColor=white" height="40"/>
+
+<br><br>
+
+<!-- EDA & Simulation -->
+<img src="https://img.shields.io/badge/KiCad-PCB%20Design-1f1f1f?style=for-the-badge&logo=kicad&logoColor=white" height="40"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Proteus-Circuit%20Simulation-1f1f1f?style=for-the-badge" height="40"/>
+&nbsp;
+<img src="https://img.shields.io/badge/LTspice-Circuit%20Simulation-1f1f1f?style=for-the-badge" height="40"/>
+
+</div>
 
 ## 🔭 Currently Exploring
 
