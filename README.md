@@ -23,7 +23,6 @@ My interests span:
 - 🔬 **VLSI & Digital Design**
 - 🤖 **AI + Hardware Integration**
 - 📡 **Digital Signal Processing**
-- 🔐 **Hardware Security & Randomness**
 - 🛠️ **Electronics Prototyping**
 
 I enjoy taking an idea from **circuit → code → prototype → working system**.
