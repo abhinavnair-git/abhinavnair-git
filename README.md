@@ -1,16 +1,65 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**abhinavnair-git/abhinavnair-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ⚡ ABHINAV S NAIR
 
-Here are some ideas to get you started:
+### Electronics & Communication Engineering • Hardware • Embedded • AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=800&center=true&vCenter=true&width=750&lines=Building+at+the+intersection+of+Hardware+%26+AI;Exploring+VLSI+%7C+Embedded+Systems+%7C+Digital+Design;Turning+Circuit+Ideas+into+Working+Systems;ECE+Student+%7C+Hardware+Enthusiast+%7C+Builder" />
+
+<br>
+
+
+</div>
+
+---
+
+## 🧭 About Me
+
+I'm an **Electronics & Communication Engineering undergraduate** interested in building systems where **hardware meets intelligence**.
+
+My interests span:
+
+- ⚡ **Embedded Systems & Microcontrollers**
+- 🔬 **VLSI & Digital Design**
+- 🤖 **AI + Hardware Integration**
+- 📡 **Digital Signal Processing**
+- 🔐 **Hardware Security & Randomness**
+- 🛠️ **Electronics Prototyping**
+
+I enjoy taking an idea from **circuit → code → prototype → working system**.
+
+
+
+# 🧰 Tech Stack
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,arduino,visualstudio" height="55"/>
+<img src="https://cdn.simpleicons.org/microchip/FFFFFF" height="55"/>
+<img src="https://cdn.simpleicons.org/fusion/FFFFFF" height="55"/>
+<img src="https://cdn.simpleicons.org/xilinx/FFFFFF" height="55"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" /> </div>
+
+
+## 🔭 Currently Exploring
+
+<div align="center">
+
+| 🔬 VLSI & Digital Design | ⚡ Embedded Systems | 🤖 AI + Hardware |
+|:---:|:---:|:---:|
+| RTL • Verilog • Digital Logic | MCU • Sensors • Interfacing | Computer Vision • OCR • Edge AI |
+
+
+
+
+</div>
+
+
+🤝 Let's Connect
+<div align="center"> <a href="https://www.linkedin.com/in/abhinav-s-nair-x1307/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="https://github.com/abhinavnair-git"> <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
+
+<br><br>
+
+⚡ Hardware × Software × Intelligence
+</div> ```
+
+
